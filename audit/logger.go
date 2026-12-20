@@ -28,7 +28,7 @@ type Event struct {
 	ID        string    `json:"id"`
 	Timestamp time.Time `json:"timestamp"`
 	Type      EventType `json:"type"`
-	Actor     string    `json:"actor"`       // service or user identity
+	Actor     string    `json:"actor"` // service or user identity
 	TenantId  string    `json:"tenantId"`
 	Token     string    `json:"token,omitempty"`
 	KeyID     string    `json:"keyId,omitempty"`

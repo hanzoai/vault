@@ -11,16 +11,16 @@ import (
 
 // Card represents a vaulted card record.
 type Card struct {
-	Token       string    `json:"token"`             // tok_... token
-	Brand       string    `json:"brand"`             // visa, mastercard, etc.
-	Last4       string    `json:"last4"`             // last 4 digits
-	ExpMonth    int       `json:"expMonth"`          // 1-12
-	ExpYear     int       `json:"expYear"`           // 4-digit year
-	Fingerprint string    `json:"fingerprint"`       // SHA-256 of PAN
-	KeyID       string    `json:"keyId"`             // encryption key ID
-	Ciphertext  string    `json:"ciphertext"`        // encrypted PAN
-	CustomerId  string    `json:"customerId"`        // owner reference
-	TenantId    string    `json:"tenantId"`          // multi-tenant isolation
+	Token       string    `json:"token"`       // tok_... token
+	Brand       string    `json:"brand"`       // visa, mastercard, etc.
+	Last4       string    `json:"last4"`       // last 4 digits
+	ExpMonth    int       `json:"expMonth"`    // 1-12
+	ExpYear     int       `json:"expYear"`     // 4-digit year
+	Fingerprint string    `json:"fingerprint"` // SHA-256 of PAN
+	KeyID       string    `json:"keyId"`       // encryption key ID
+	Ciphertext  string    `json:"ciphertext"`  // encrypted PAN
+	CustomerId  string    `json:"customerId"`  // owner reference
+	TenantId    string    `json:"tenantId"`    // multi-tenant isolation
 	CreatedAt   time.Time `json:"createdAt"`
 	UpdatedAt   time.Time `json:"updatedAt"`
 }

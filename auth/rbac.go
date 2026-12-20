@@ -80,7 +80,7 @@ func Authorize(role Role, op Operation) error {
 
 // Identity represents an authenticated caller.
 type Identity struct {
-	Subject  string `json:"sub"`       // service or user ID
-	TenantId string `json:"tenantId"`  // which tenant
-	Role     Role   `json:"role"`      // RBAC role
+	Subject  string `json:"sub"`      // service or user ID
+	TenantId string `json:"tenantId"` // which tenant
+	Role     Role   `json:"role"`     // RBAC role
 }
